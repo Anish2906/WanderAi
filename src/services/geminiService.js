@@ -1,6 +1,6 @@
 import { GoogleGenerativeAI } from '@google/generative-ai';
 
-const API_KEY = 'AIzaSyCrlAwJ6clMkscW20L4oUquZGyDrIPpVvg';
+const API_KEY = 'AIzaSyAEcrDbC8p1TFy9RFZnW0s0ekt-JZOhOMw';
 const genAI = new GoogleGenerativeAI(API_KEY);
 
 export const generateItinerary = async (formData) => {
